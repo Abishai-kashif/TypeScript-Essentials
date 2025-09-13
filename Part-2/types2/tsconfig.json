@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "declaration": true,
+        // "noImplicitAny": true,
+        "strictNullChecks": true,
+        // "noEmitOnError": true,
+        "noUncheckedIndexedAccess": true
+    }
+}
